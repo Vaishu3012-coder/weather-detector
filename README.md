@@ -26,6 +26,8 @@ The Weather Detector App is a modern and responsive web application that provide
 ---
 
 ## 📸 Screenshots
+<img width="1909" height="882" alt="weather detector-1" src="https://github.com/user-attachments/assets/4b95ac9b-c146-4bfb-88df-2c1423d22991" />
+
 
 
 ---
